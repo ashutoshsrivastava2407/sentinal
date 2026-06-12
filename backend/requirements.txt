@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+networkx
+pandas
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
